@@ -1,0 +1,14 @@
+﻿{
+    "controls":  {
+                     "duress_flow_validated":  true,
+                     "ratchet_rotation_validated":  true,
+                     "traffic_camouflage_validated":  true
+                 },
+    "findings":  [
+                     {
+                         "status":  "resolved",
+                         "id":  "RT-SAMPLE-001",
+                         "severity":  "critical"
+                     }
+                 ]
+}

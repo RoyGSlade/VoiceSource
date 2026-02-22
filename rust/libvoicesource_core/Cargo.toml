@@ -1,0 +1,48 @@
+[package]
+name = "libvoicesource_core"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = []
+realtime-audio = ["dep:cpal", "dep:opus"]
+
+[lib]
+name = "libvoicesource_core"
+path = "src/lib.rs"
+
+[dependencies]
+iroh = "=0.96.1"
+emissary-core = "=0.3.1"
+emissary-util = { version = "=0.3.1", default-features = false, features = ["tokio"] }
+yosemite = { git = "https://github.com/altonen/yosemite.git", rev = "15354997094b78d8601c666d4c19272cc40d5a8b", default-features = false, features = ["tokio"] }
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "net", "io-util", "process"] }
+tracing = "0.1"
+cpal = { version = "0.17.1", optional = true }
+opus = { version = "0.3.1", optional = true }
+ed25519-dalek = { version = "2", features = ["rand_core", "zeroize"] }
+base64 = "0.22"
+hex = "0.4"
+hkdf = "0.12"
+httparse = "1"
+rand = "0.8"
+sha2 = "0.10"
+url = "2"
+zeroize = "1"
+
+[[test]]
+name = "test_iroh_bootstrap"
+path = "../../tests/rust/test_iroh_bootstrap.rs"
+
+[[test]]
+name = "test_ratchet_state"
+path = "../../tests/rust/test_ratchet_state.rs"
+
+[[test]]
+name = "test_audio_latency"
+path = "../../tests/rust/test_audio_latency.rs"
+
+[[test]]
+name = "test_ratchet_rotation"
+path = "../../tests/rust/test_ratchet_rotation.rs"

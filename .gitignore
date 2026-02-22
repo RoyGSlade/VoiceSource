@@ -1,0 +1,33 @@
+# Rust
+/rust/target/
+/rust/vendor/
+Cargo.lock
+
+# Flutter / Dart
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+scout/flutter/build/
+citadel/flutter/build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Windows / OS
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# VoiceSource Specific
+/build/pyinstaller/
+instance.lock
+/docs/
+EXECUTION_LAYOUT.md
+v1.md

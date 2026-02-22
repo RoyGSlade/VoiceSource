@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+option java_multiple_files = true;
+
+message ContactNoteRecord {
+  uint32 schema_version = 1;
+  string note_id = 2;
+  string contact_id = 3;
+  uint64 created_at_unix = 4;
+  uint64 updated_at_unix = 5;
+  string encrypted_body = 6;
+  bool sync_enabled = 7;
+}
+
+message ContactNoteUpsert {
+  uint32 schema_version = 1;
+  string note_id = 2;
+  string contact_id = 3;
+  string encrypted_body = 4;
+}
+
+message ContactNoteGet {
+  uint32 schema_version = 1;
+  string note_id = 2;
+}
+
+message ContactNoteList {
+  uint32 schema_version = 1;
+  string contact_id = 2;
+}
+
+message ContactNoteSyncPolicy {
+  uint32 schema_version = 1;
+  string contact_id = 2;
+  bool sync_enabled = 3;
+}

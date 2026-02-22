@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "commands": [
+    {
+      "name": "bridge.bootstrap",
+      "args": ["citadel_session_id", "device_id"],
+      "required_args": ["citadel_session_id", "device_id"]
+    },
+    {
+      "name": "session.start",
+      "args": ["conversation_id"],
+      "required_args": ["conversation_id"]
+    },
+    {
+      "name": "session.stop",
+      "args": ["reason"],
+      "required_args": ["reason"]
+    },
+    {
+      "name": "call.set_mute",
+      "args": ["muted"],
+      "required_args": ["muted"]
+    },
+    {
+      "name": "call.set_gain",
+      "args": ["gain"],
+      "required_args": ["gain"]
+    },
+    {
+      "name": "chat.send_text",
+      "args": ["conversation_id", "text"],
+      "required_args": ["conversation_id", "text"]
+    },
+    {
+      "name": "citadel.sync_state",
+      "args": ["line_health", "tunnel_healthy"],
+      "required_args": ["line_health", "tunnel_healthy"]
+    },
+    {
+      "name": "line_health.snapshot",
+      "args": [],
+      "required_args": []
+    },
+    {
+      "name": "sync.pull_events",
+      "args": ["thread_id", "from_sequence_id", "max_events"],
+      "required_args": ["thread_id", "from_sequence_id"]
+    },
+    {
+      "name": "sync.ack_checkpoint",
+      "args": ["device_id", "thread_id", "sequence_id"],
+      "required_args": ["device_id", "thread_id", "sequence_id"]
+    },
+    {
+      "name": "sync.state_hash",
+      "args": ["thread_id"],
+      "required_args": ["thread_id"]
+    },
+    {
+      "name": "pairing.consume_ticket",
+      "args": ["ticket_id", "ticket_code", "device_id", "pake_context", "fingerprint", "expires_at_unix", "relay_hint"],
+      "required_args": ["ticket_id", "ticket_code", "device_id", "pake_context", "fingerprint", "expires_at_unix", "relay_hint"]
+    }
+  ],
+  "sensitive_field_denylist": [
+    "audio_bytes",
+    "raw_audio",
+    "pcm",
+    "wave_bytes",
+    "session_secret",
+    "private_key",
+    "ratchet_key"
+  ],
+  "approved_event_fields": [
+    "citadel_session_id",
+    "device_id",
+    "session_active",
+    "line_health",
+    "muted",
+    "gain",
+    "message_id",
+    "chat_preview",
+    "security_boundary",
+    "handled_command",
+    "reason",
+    "pairing_status",
+    "line_health_ux",
+    "suspended_by_os",
+    "resync_pending",
+    "thread_id",
+    "sync_events",
+    "has_more",
+    "latest_sequence_id",
+    "state_hash",
+    "checkpoint"
+  ]
+}

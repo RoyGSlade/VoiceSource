@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+message ContactProfile {
+  string contact_id = 1;
+  string display_name = 2;
+  string note_preview = 3;
+  string avatar_asset = 4;
+  bool online = 5;
+  uint64 updated_at_unix = 6;
+}
+
+message ContactProfileUpsert {
+  ContactProfile profile = 1;
+}

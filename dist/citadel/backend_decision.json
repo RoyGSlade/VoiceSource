@@ -1,0 +1,12 @@
+{
+  "fallback_triggered": false,
+  "metrics": {
+    "bundle_size_mb": 0.0,
+    "startup_time_ms": 0.0
+  },
+  "selected_backend": "pyinstaller",
+  "thresholds": {
+    "max_bundle_size_mb": 220,
+    "max_startup_time_ms": 3500
+  }
+}

@@ -1,0 +1,147 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+option java_multiple_files = true;
+
+enum MicControlCommandType {
+  MIC_CONTROL_COMMAND_TYPE_UNSPECIFIED = 0;
+  MIC_CONTROL_COMMAND_TYPE_ENUMERATE_DEVICES = 1;
+  MIC_CONTROL_COMMAND_TYPE_SELECT_DEVICES = 2;
+  MIC_CONTROL_COMMAND_TYPE_SET_MUTE = 3;
+  MIC_CONTROL_COMMAND_TYPE_SET_GAIN = 4;
+  MIC_CONTROL_COMMAND_TYPE_SET_GATING = 5;
+  MIC_CONTROL_COMMAND_TYPE_SET_PROFILE = 6;
+  MIC_CONTROL_COMMAND_TYPE_SET_HOTKEY = 7;
+  MIC_CONTROL_COMMAND_TYPE_TRIGGER_TEST_TONE = 8;
+}
+
+enum MicProfileKind {
+  MIC_PROFILE_KIND_UNSPECIFIED = 0;
+  MIC_PROFILE_KIND_STREAMING = 1;
+  MIC_PROFILE_KIND_OFFICE = 2;
+  MIC_PROFILE_KIND_HEADSET = 3;
+  MIC_PROFILE_KIND_CUSTOM = 4;
+}
+
+enum MicHotkeyAction {
+  MIC_HOTKEY_ACTION_UNSPECIFIED = 0;
+  MIC_HOTKEY_ACTION_PUSH_TO_TALK = 1;
+  MIC_HOTKEY_ACTION_TOGGLE_MUTE = 2;
+}
+
+message MicDeviceRef {
+  string device_id = 1;
+  string device_label_redacted = 2;
+  bool is_default = 3;
+}
+
+message MicProfileSettings {
+  MicProfileKind profile = 1;
+  float gain = 2;
+  float gating_sensitivity = 3;
+  bool push_to_talk = 4;
+}
+
+message EnumerateDevicesRequest {
+  bool include_output_devices = 1;
+}
+
+message SelectDevicesRequest {
+  string input_device_id = 1;
+  string output_device_id = 2;
+}
+
+message SetMuteRequest {
+  bool muted = 1;
+}
+
+message SetGainRequest {
+  float gain = 1;
+}
+
+message SetGatingRequest {
+  float sensitivity = 1;
+}
+
+message SetProfileRequest {
+  MicProfileSettings settings = 1;
+}
+
+message SetHotkeyRequest {
+  MicHotkeyAction action = 1;
+  string key_chord = 2;
+}
+
+message TriggerTestToneRequest {
+  uint32 tone_hz = 1;
+  uint32 duration_ms = 2;
+}
+
+message MicControlCommand {
+  uint32 schema_version = 1;
+  string command_id = 2;
+  string capability_scope = 3;
+  MicControlCommandType command_type = 4;
+  oneof command {
+    EnumerateDevicesRequest enumerate_devices = 10;
+    SelectDevicesRequest select_devices = 11;
+    SetMuteRequest set_mute = 12;
+    SetGainRequest set_gain = 13;
+    SetGatingRequest set_gating = 14;
+    SetProfileRequest set_profile = 15;
+    SetHotkeyRequest set_hotkey = 16;
+    TriggerTestToneRequest trigger_test_tone = 17;
+  }
+}
+
+message DeviceInventoryEvent {
+  repeated MicDeviceRef input_devices = 1;
+  repeated MicDeviceRef output_devices = 2;
+}
+
+message DeviceSwappedEvent {
+  string previous_input_device_id = 1;
+  string active_input_device_id = 2;
+  string previous_output_device_id = 3;
+  string active_output_device_id = 4;
+}
+
+message MicMeterSample {
+  float rms = 1;
+  float peak = 2;
+  bool clipped = 3;
+}
+
+message MeterEvent {
+  MicMeterSample sample = 1;
+  uint64 sample_unix_ms = 2;
+}
+
+message ProfileAppliedEvent {
+  MicProfileSettings settings = 1;
+}
+
+message HotkeyConflictEvent {
+  MicHotkeyAction action = 1;
+  string key_chord = 2;
+  string reason = 3;
+}
+
+message CommandRejectedEvent {
+  string command_id = 1;
+  string reason = 2;
+}
+
+message MicControlEvent {
+  uint32 schema_version = 1;
+  string command_id = 2;
+  oneof event {
+    DeviceInventoryEvent device_inventory = 10;
+    DeviceSwappedEvent device_swapped = 11;
+    MeterEvent meter = 12;
+    ProfileAppliedEvent profile_applied = 13;
+    HotkeyConflictEvent hotkey_conflict = 14;
+    CommandRejectedEvent command_rejected = 15;
+  }
+}

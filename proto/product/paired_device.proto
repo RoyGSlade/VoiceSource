@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+message PairedDevice {
+  string device_id = 1;
+  string device_alias = 2;
+  string platform = 3;
+  string trust_state = 4;
+  uint64 paired_at_unix = 5;
+}
+
+message PairedDeviceSnapshot {
+  repeated PairedDevice devices = 1;
+}

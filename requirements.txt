@@ -1,0 +1,8 @@
+# VoiceSource consolidated Python dependencies.
+# Usage:
+#   python -m pip install -r requirements.txt
+#
+# This pulls dependencies for the currently extracted Python components.
+protobuf>=6.33.0,<7
+-r isolated_components/speech_to_text_bare/requirements.txt
+-r isolated_components/text_to_speech_bare/requirements.txt

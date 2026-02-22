@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+option java_multiple_files = true;
+
+message InviteCode {
+  uint32 schema_version = 1;
+  string invite_id = 2;
+  string code = 3;
+  uint32 entropy_bits = 4;
+  uint64 expires_at_unix = 5;
+  bool single_use = 6;
+}
+
+message InviteVerificationRequest {
+  uint32 schema_version = 1;
+  string invite_id = 2;
+  string candidate_code = 3;
+  uint64 request_unix_ms = 4;
+  string proof_nonce = 5;
+  string proof_hash = 6;
+}
+
+message InviteVerificationResult {
+  uint32 schema_version = 1;
+  string invite_id = 2;
+  bool accepted = 3;
+  string reason = 4;
+  uint64 retry_after_ms = 5;
+}
+
+message RoomInvite {
+  uint32 schema_version = 1;
+  string room_id = 2;
+  string invite_id = 3;
+  string issued_by_node_id = 4;
+}

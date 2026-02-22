@@ -1,0 +1,16 @@
+{
+  "step_id": "2.3",
+  "generated_at": "2026-02-16T00:00:00Z",
+  "waivers": {
+    "Darwin": {
+      "owner": "release-engineering",
+      "reason": "No clean macOS host is attached to this execution environment. Capture and replace with real darwin.json in CI before external release.",
+      "expires_on": "2026-03-31"
+    },
+    "Linux": {
+      "owner": "release-engineering",
+      "reason": "No clean Linux host is attached to this execution environment. Capture and replace with real linux.json in CI before external release.",
+      "expires_on": "2026-03-31"
+    }
+  }
+}

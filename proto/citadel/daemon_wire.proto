@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package voicesource.citadel.daemon.v1;
+
+// Command payload keeps args as canonical JSON to preserve strict metadata
+// controls while still using protobuf transport framing.
+message CommandPayload {
+  string command = 1;
+  string request_id = 2;
+  string args_json = 3;
+  string capability_token = 4;
+}
+
+message EventPayload {
+  string request_id = 1;
+  string status = 2;
+  string data_json = 3;
+}
+
+message CommandEnvelope {
+  uint32 schema_version = 1;
+  string kind = 2;
+  CommandPayload payload = 3;
+}
+
+message EventEnvelope {
+  uint32 schema_version = 1;
+  string kind = 2;
+  EventPayload payload = 3;
+}

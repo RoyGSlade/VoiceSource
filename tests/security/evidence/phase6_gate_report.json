@@ -1,0 +1,10 @@
+{
+  "issues": [],
+  "report": "C:/Users/donav/Desktop/VoiceSource/tests/security/evidence/red_team_report.json",
+  "required_controls": [
+    "traffic_camouflage_validated",
+    "duress_flow_validated",
+    "ratchet_rotation_validated"
+  ],
+  "status": "pass"
+}

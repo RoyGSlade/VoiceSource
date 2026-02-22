@@ -1,0 +1,30 @@
+{
+  "audit": {
+    "error": "error: no such command: `audit`\n\nhelp: a command with a similar name exists: `add`\n\nhelp: view all installed commands with `cargo --list`\nhelp: find a package to install `audit` with `cargo search cargo-audit`"
+  },
+  "foundational_unsafe_allowlist": [
+    "bytes",
+    "hyper",
+    "reqwest",
+    "ring",
+    "rustls",
+    "tokio"
+  ],
+  "geiger": {
+    "error": "error: no such command: `geiger`\n\nhelp: view all installed commands with `cargo --list`\nhelp: find a package to install `geiger` with `cargo search cargo-geiger`",
+    "unsafe_counts": null
+  },
+  "issues": [],
+  "pinned_iroh_relay_patch_path": "vendor/iroh-relay-0.96.1-pinned",
+  "pinned_yosemite_rev": "15354997094b78d8601c666d4c19272cc40d5a8b",
+  "status": "pass",
+  "strict_zero_unsafe_crates": [
+    "yosemite",
+    "emissary-core"
+  ],
+  "warnings": [
+    "error: no such command: `geiger`\n\nhelp: view all installed commands with `cargo --list`\nhelp: find a package to install `geiger` with `cargo search cargo-geiger`",
+    "error: no such command: `audit`\n\nhelp: a command with a similar name exists: `add`\n\nhelp: view all installed commands with `cargo --list`\nhelp: find a package to install `audit` with `cargo search cargo-audit`"
+  ],
+  "workspace_root": "C:/Users/donav/Desktop/VoiceSource/rust"
+}

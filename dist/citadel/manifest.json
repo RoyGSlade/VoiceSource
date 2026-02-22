@@ -1,0 +1,11 @@
+{
+  "files": [
+    {
+      "path": "C:/Users/donav/Desktop/VoiceSource/dist/citadel/citadel_daemon.exe",
+      "sha256": "78c3aa3908776851b3f7bb25f583a23687c27d6bdd520db7490a03ce5161509b",
+      "size_bytes": 22570958
+    }
+  ],
+  "generated_at": "2026-02-22T02:53:57.339625+00:00",
+  "release_id": "public-candidate"
+}

@@ -1,0 +1,46 @@
+{
+  "classifier_accuracy": 0.3333333333333333,
+  "inputs": {
+    "max_classifier_accuracy": 0.6,
+    "max_mode_variance": 0.25,
+    "max_payload_span_bytes": 24,
+    "trace_file": "C:/Users/donav/Desktop/VoiceSource/tests/security/evidence/traffic_trace.json"
+  },
+  "mode_spreads": {
+    "mean_gap_ms": 0.0,
+    "mean_payload_bytes": 0.0,
+    "packet_rate_per_sec": 0.0
+  },
+  "mode_summary": {
+    "idle": {
+      "mean_gap_ms": 19.90909090909091,
+      "mean_payload_bytes": 255.75,
+      "packet_count": 12.0,
+      "packet_rate_per_sec": 54.794520547945204,
+      "payload_span_bytes": 4.0,
+      "std_gap_ms": 0.7925270806437589
+    },
+    "mute": {
+      "mean_gap_ms": 19.90909090909091,
+      "mean_payload_bytes": 255.75,
+      "packet_count": 12.0,
+      "packet_rate_per_sec": 54.794520547945204,
+      "payload_span_bytes": 4.0,
+      "std_gap_ms": 0.7925270806437589
+    },
+    "talk": {
+      "mean_gap_ms": 19.90909090909091,
+      "mean_payload_bytes": 255.75,
+      "packet_count": 12.0,
+      "packet_rate_per_sec": 54.794520547945204,
+      "payload_span_bytes": 4.0,
+      "std_gap_ms": 0.7925270806437589
+    }
+  },
+  "requirements": {
+    "classifier_resistance": true,
+    "mode_variance": true,
+    "payload_normalized": true
+  },
+  "status": "pass"
+}

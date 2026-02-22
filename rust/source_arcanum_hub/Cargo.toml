@@ -1,0 +1,10 @@
+[package]
+name = "source_arcanum_hub"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "source_arcanum_hub"
+path = "src/lib.rs"
+
+[dependencies]

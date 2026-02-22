@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+option java_multiple_files = true;
+
+enum HubLeaseStatus {
+  HUB_LEASE_STATUS_UNSPECIFIED = 0;
+  HUB_LEASE_STATUS_GRANTED = 1;
+  HUB_LEASE_STATUS_DENIED = 2;
+  HUB_LEASE_STATUS_RELEASED = 3;
+}
+
+message HubLeaseRequest {
+  uint32 schema_version = 1;
+  string request_id = 2;
+  string session_id = 3;
+  string capability_token = 4;
+  string model_id = 5;
+  uint32 ttl_seconds = 6;
+  uint32 max_parallel_requests = 7;
+}
+
+message HubLeaseGrant {
+  uint32 schema_version = 1;
+  string lease_id = 2;
+  string request_id = 3;
+  string session_id = 4;
+  string model_id = 5;
+  uint64 expires_at_unix = 6;
+}
+
+message HubLeaseDeny {
+  uint32 schema_version = 1;
+  string request_id = 2;
+  string reason = 3;
+  uint64 retry_after_ms = 4;
+}
+
+message HubLeaseRenew {
+  uint32 schema_version = 1;
+  string lease_id = 2;
+  string capability_token = 3;
+  uint32 ttl_seconds = 4;
+}
+
+message HubLeaseRelease {
+  uint32 schema_version = 1;
+  string lease_id = 2;
+  string capability_token = 3;
+}

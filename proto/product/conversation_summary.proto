@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+message ConversationSummary {
+  string conversation_id = 1;
+  string contact_id = 2;
+  string last_preview = 3;
+  uint32 unread_count = 4;
+  uint64 last_message_at_unix = 5;
+  bool active_session = 6;
+}
+
+message ConversationMessage {
+  string message_id = 1;
+  string conversation_id = 2;
+  string sender_id = 3;
+  string preview_text = 4;
+  uint64 created_at_unix = 5;
+  bool outgoing = 6;
+}
+
+message ConversationThreadSnapshot {
+  string conversation_id = 1;
+  repeated ConversationMessage messages = 2;
+}

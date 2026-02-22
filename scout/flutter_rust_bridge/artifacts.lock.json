@@ -1,0 +1,14 @@
+{
+  "artifacts": [
+    {
+      "path": "scout/flutter/lib/bridge/generated/scout_bridge_contract.g.dart",
+      "sha256": "df357429dbe0fa1c95384b0a4fed65e5c37bdbe086d1cb5d8e9caecfed9236d8"
+    },
+    {
+      "path": "rust/libvoicesource_core/src/ffi/scout_bridge_contract.rs",
+      "sha256": "039f6bae78dceea01786e8dcdbd39df9e7aaea5462f62224390b7d605157e81d"
+    }
+  ],
+  "schema_path": "scout/flutter_rust_bridge/schema/scout_bridge_contract.json",
+  "schema_sha256": "d8d1ac4b1837c35fe6eb90b2c07f46c7b8490a3e4391f95f8b6f2c9ca96007f2"
+}

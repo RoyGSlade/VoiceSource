@@ -1,0 +1,46 @@
+{
+  "endpoint_summary": {
+    "endpoint_count": 6,
+    "endpoints": [
+      "android.googleapis.com",
+      "connectivitycheck.gstatic.com",
+      "mtalk.google.com",
+      "phonedeviceverification-pa.googleapis.com",
+      "play.googleapis.com",
+      "www.gstatic.com"
+    ],
+    "findings": []
+  },
+  "inputs": {
+    "endpoints_file": "C:/Users/donav/Desktop/VoiceSource/tests/scout/evidence/scout_phase5_soak.endpoints.txt",
+    "line_health_file": "C:/Users/donav/Desktop/VoiceSource/tests/scout/evidence/line_health.json",
+    "require_line_health_coverage": true,
+    "require_transparency_states": true
+  },
+  "line_health_summary": {
+    "event_count": 6,
+    "has_recovery_transition": true,
+    "has_required_states": true,
+    "has_transparency_states": true,
+    "state_counts": {
+      "degraded": 1,
+      "offline": 1,
+      "online": 2,
+      "resync_pending": 1,
+      "suspended_by_os": 1
+    },
+    "transitions": [
+      "online->suspended_by_os",
+      "suspended_by_os->offline",
+      "offline->resync_pending",
+      "resync_pending->degraded",
+      "degraded->online"
+    ]
+  },
+  "requirements": {
+    "line_health_coverage": true,
+    "line_health_transparency": true,
+    "no_push_endpoints": true
+  },
+  "status": "pass"
+}

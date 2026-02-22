@@ -1,0 +1,8 @@
+numpy
+sounddevice
+requests
+pyyaml
+comtypes
+kokoro; python_version < "3.13"
+kokoro-onnx
+onnxruntime

@@ -1,0 +1,57 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+option java_multiple_files = true;
+
+enum TextAlign {
+  TEXT_ALIGN_UNSPECIFIED = 0;
+  TEXT_ALIGN_START = 1;
+  TEXT_ALIGN_CENTER = 2;
+  TEXT_ALIGN_END = 3;
+  TEXT_ALIGN_JUSTIFY = 4;
+}
+
+enum FontSource {
+  FONT_SOURCE_UNSPECIFIED = 0;
+  FONT_SOURCE_BUNDLED_LOCAL = 1;
+  FONT_SOURCE_USER_IMPORTED_LOCAL = 2;
+}
+
+message TextStyleRun {
+  uint32 run_index = 1;
+  string text = 2;
+  bool bold = 3;
+  bool italic = 4;
+  bool underline = 5;
+  bool strikethrough = 6;
+  string color_hex = 7;
+  string font_family = 8;
+  FontSource font_source = 9;
+}
+
+message ParagraphStyle {
+  uint32 paragraph_index = 1;
+  TextAlign align = 2;
+  uint32 indent_level = 3;
+  float line_height_em = 4;
+}
+
+message RichTextDocument {
+  uint32 schema_version = 1;
+  repeated TextStyleRun runs = 2;
+  repeated ParagraphStyle paragraphs = 3;
+}
+
+message RichTextCommand {
+  uint32 schema_version = 1;
+  string command_id = 2;
+  RichTextDocument document = 3;
+}
+
+message RichTextRenderSnapshot {
+  uint32 schema_version = 1;
+  string snapshot_id = 2;
+  string deterministic_hash = 3;
+  RichTextDocument document = 4;
+}

@@ -1,0 +1,6 @@
+﻿android.googleapis.com
+connectivitycheck.gstatic.com
+mtalk.google.com
+phonedeviceverification-pa.googleapis.com
+play.googleapis.com
+www.gstatic.com

@@ -1,0 +1,9 @@
+[workspace]
+members = [
+  "libvoicesource_core",
+  "source_arcanum_hub",
+]
+resolver = "2"
+
+[patch.crates-io]
+iroh-relay = { path = "vendor/iroh-relay-0.96.1-pinned" }

@@ -1,0 +1,10 @@
+﻿{
+  "events": [
+    {"state":"online","source":"runtime_drill","timestamp_unix_ms":1000},
+    {"state":"suspended_by_os","source":"runtime_drill","timestamp_unix_ms":1500},
+    {"state":"offline","source":"runtime_drill","timestamp_unix_ms":2000},
+    {"state":"resync_pending","source":"runtime_drill","timestamp_unix_ms":2500},
+    {"state":"degraded","source":"runtime_drill","timestamp_unix_ms":3000},
+    {"state":"online","source":"runtime_drill","timestamp_unix_ms":4000}
+  ]
+}

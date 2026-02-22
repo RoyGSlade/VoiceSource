@@ -1,0 +1,39 @@
+{
+  "backend_decision": {
+    "fallback_triggered": false,
+    "metrics": {
+      "bundle_size_mb": 0.0,
+      "startup_time_ms": 0.0
+    },
+    "selected_backend": "pyinstaller",
+    "thresholds": {
+      "max_bundle_size_mb": 220,
+      "max_startup_time_ms": 3500
+    }
+  },
+  "captured_at": "2026-02-16T21:29:52.193868+00:00",
+  "checks": {
+    "artifact_built": true,
+    "backend_decision_present": true,
+    "launch_without_python": false,
+    "manifest_verified": true,
+    "preflight_passed": true
+  },
+  "host": {
+    "hostname": "DESKTOP-33NMDG0",
+    "machine": "AMD64",
+    "os": "Windows",
+    "os_release": "11",
+    "os_version": "10.0.26200",
+    "python_executable": "",
+    "python_preinstalled": "yes"
+  },
+  "launch": {
+    "artifact_path": "C:\\Users\\donav\\Desktop\\VoiceSource\\dist\\citadel\\citadel_daemon.exe",
+    "exit_code": 0,
+    "ok": true,
+    "output_excerpt": ""
+  },
+  "manifest_path": "C:\\Users\\donav\\Desktop\\VoiceSource\\dist\\citadel\\manifest.json",
+  "release_id": "local-win"
+}

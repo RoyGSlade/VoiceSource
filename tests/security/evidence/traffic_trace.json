@@ -1,0 +1,184 @@
+﻿{
+    "events":  [
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000000,
+                       "payload_bytes":  254
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000019,
+                       "payload_bytes":  255
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000039,
+                       "payload_bytes":  256
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000060,
+                       "payload_bytes":  257
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000079,
+                       "payload_bytes":  258
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000099,
+                       "payload_bytes":  254
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000120,
+                       "payload_bytes":  255
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000139,
+                       "payload_bytes":  256
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000159,
+                       "payload_bytes":  257
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000180,
+                       "payload_bytes":  258
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000199,
+                       "payload_bytes":  254
+                   },
+                   {
+                       "mode":  "talk",
+                       "timestamp_unix_ms":  1770000000219,
+                       "payload_bytes":  255
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000005,
+                       "payload_bytes":  254
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000024,
+                       "payload_bytes":  255
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000044,
+                       "payload_bytes":  256
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000065,
+                       "payload_bytes":  257
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000084,
+                       "payload_bytes":  258
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000104,
+                       "payload_bytes":  254
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000125,
+                       "payload_bytes":  255
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000144,
+                       "payload_bytes":  256
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000164,
+                       "payload_bytes":  257
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000185,
+                       "payload_bytes":  258
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000204,
+                       "payload_bytes":  254
+                   },
+                   {
+                       "mode":  "mute",
+                       "timestamp_unix_ms":  1770000000224,
+                       "payload_bytes":  255
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000010,
+                       "payload_bytes":  254
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000029,
+                       "payload_bytes":  255
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000049,
+                       "payload_bytes":  256
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000070,
+                       "payload_bytes":  257
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000089,
+                       "payload_bytes":  258
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000109,
+                       "payload_bytes":  254
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000130,
+                       "payload_bytes":  255
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000149,
+                       "payload_bytes":  256
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000169,
+                       "payload_bytes":  257
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000190,
+                       "payload_bytes":  258
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000209,
+                       "payload_bytes":  254
+                   },
+                   {
+                       "mode":  "idle",
+                       "timestamp_unix_ms":  1770000000229,
+                       "payload_bytes":  255
+                   }
+               ]
+}

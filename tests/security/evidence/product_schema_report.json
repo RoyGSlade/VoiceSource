@@ -1,0 +1,13 @@
+{
+  "checked_files": [
+    "attachments.proto",
+    "contact_notes.proto",
+    "hub_lease.proto",
+    "invites.proto",
+    "mic_control.proto",
+    "rich_text.proto"
+  ],
+  "issues": [],
+  "package": "voicesource.product.v1",
+  "status": "pass"
+}

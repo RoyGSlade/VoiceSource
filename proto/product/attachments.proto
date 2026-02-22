@@ -1,0 +1,72 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+option java_multiple_files = true;
+
+enum AttachmentMediaClass {
+  ATTACHMENT_MEDIA_CLASS_UNSPECIFIED = 0;
+  ATTACHMENT_MEDIA_CLASS_IMAGE = 1;
+  ATTACHMENT_MEDIA_CLASS_TEXT = 2;
+  ATTACHMENT_MEDIA_CLASS_ARCHIVE = 3;
+  ATTACHMENT_MEDIA_CLASS_BINARY = 4;
+  ATTACHMENT_MEDIA_CLASS_EXECUTABLE = 5;
+}
+
+enum AttachmentTransferState {
+  ATTACHMENT_TRANSFER_STATE_UNSPECIFIED = 0;
+  ATTACHMENT_TRANSFER_STATE_OFFERED = 1;
+  ATTACHMENT_TRANSFER_STATE_ACCEPTED = 2;
+  ATTACHMENT_TRANSFER_STATE_TRANSFER_IN_PROGRESS = 3;
+  ATTACHMENT_TRANSFER_STATE_TRANSFERRED = 4;
+  ATTACHMENT_TRANSFER_STATE_VERIFIED = 5;
+  ATTACHMENT_TRANSFER_STATE_PREVIEWABLE = 6;
+  ATTACHMENT_TRANSFER_STATE_EXPORTED = 7;
+  ATTACHMENT_TRANSFER_STATE_REJECTED = 8;
+}
+
+message AttachmentMetadata {
+  string attachment_id = 1;
+  string file_name = 2;
+  uint64 size_bytes = 3;
+  string sha256 = 4;
+  AttachmentMediaClass media_class = 5;
+  bytes encryption_header = 6;
+}
+
+message AttachmentOffer {
+  uint32 schema_version = 1;
+  string offer_id = 2;
+  string thread_id = 3;
+  AttachmentMetadata metadata = 4;
+}
+
+message AttachmentAccept {
+  uint32 schema_version = 1;
+  string offer_id = 2;
+  bool accepted = 3;
+  bool queue_without_download = 4;
+}
+
+message AttachmentCheckpoint {
+  string transfer_id = 1;
+  uint64 chunk_index = 2;
+  uint64 committed_bytes = 3;
+}
+
+message AttachmentProgress {
+  uint32 schema_version = 1;
+  string transfer_id = 2;
+  uint64 transferred_bytes = 3;
+  uint64 total_bytes = 4;
+  AttachmentCheckpoint checkpoint = 5;
+}
+
+message AttachmentReceipt {
+  uint32 schema_version = 1;
+  string transfer_id = 2;
+  string attachment_id = 3;
+  string verified_sha256 = 4;
+  AttachmentTransferState final_state = 5;
+  bytes receiver_signature = 6;
+}

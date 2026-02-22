@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package voicesource.product.v1;
+
+message SessionPresence {
+  string conversation_id = 1;
+  string contact_id = 2;
+  bool session_active = 3;
+  string line_health_ux = 4;
+  string session_status_ux = 5;
+  uint64 updated_at_unix = 6;
+}
